@@ -124,17 +124,32 @@ A deep-learning project exploring transfer learning with a pretrained Vision Tra
 <a href="https://leetcode.com/u/SohamKharatmal/"><img src="https://img.shields.io/badge/LeetCode-SohamKharatmal-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
 <a href="https://github.com/sohamkharatmal"><img src="https://img.shields.io/badge/GitHub-sohamkharatmal-181717?style=for-the-badge&logo=github"/></a>
 
-<table align="center">
-<tr><td align="center">
+<div align="center">
 
-**while (curious)**
+**`~/soham/life.cpp` — EXECUTION IN PROGRESS**
 
-learn() &nbsp; · &nbsp; solve() &nbsp; · &nbsp; experiment() &nbsp; · &nbsp; build()
+</div>
 
-<sub>Keep learning. Keep solving. Keep building.</sub>
+```cpp
+#include <iostream>
 
-</td></tr>
-</table>
+int main() {
+    while (curious) {
+        learn();
+        solve();
+        experiment();
+        build();
+    }
+
+    return 0;
+}
+```
+
+<div align="center">
+
+<sub>STATUS: Always learning · Always building</sub>
+
+</div>
 
 **Thanks for visiting! Let's connect, collaborate, and build something meaningful.**
 
