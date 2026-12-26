@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Soham Kharatmal — terminal profile banner</title>
+<desc id="desc">Dark terminal-inspired banner with neon green code accents.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05080b"/><stop offset=".55" stop-color="#0b1717"/><stop offset="1" stop-color="#07100d"/></linearGradient>
+<linearGradient id="glow"><stop stop-color="#00ff9c" stop-opacity="0"/><stop offset=".5" stop-color="#00ff9c" stop-opacity=".9"/><stop offset="1" stop-color="#00ff9c" stop-opacity="0"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#00ff9c" stroke-opacity=".08"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="22" fill="url(#bg)"/><rect width="1200" height="300" rx="22" fill="url(#grid)"/>
+<rect x="38" y="32" width="1124" height="236" rx="14" fill="#080d10" stroke="#1d3930"/>
+<path d="M38 76H1162" stroke="#1d3930"/><circle cx="64" cy="54" r="6" fill="#ff5f56"/><circle cx="86" cy="54" r="6" fill="#ffbd2e"/><circle cx="108" cy="54" r="6" fill="#27c93f"/>
+<g font-family="monospace" font-size="14" fill="#6e8c80"><text x="140" y="59">soham@vjti:~</text><text x="1040" y="59">PROFILE.README</text></g>
+<g font-family="monospace"><text x="82" y="119" font-size="17" fill="#00ff9c">$ whoami</text><text x="82" y="171" font-size="39" font-weight="700" fill="#e8fff4">SOHAM KHARATMAL</text><text x="84" y="207" font-size="17" fill="#a4c7b8">SY Computer Engineering · VJTI Mumbai</text><text x="84" y="240" font-size="15" fill="#00ff9c">AI / ML  •  TRANSFORMERS  •  COMPETITIVE PROGRAMMING</text></g>
+<path d="M82 254H1118" stroke="url(#glow)" stroke-width="2"/><text x="1090" y="239" font-family="monospace" font-size="12" fill="#4d7765" text-anchor="end">[ BUILD • LEARN • REPEAT ]</text>
+</svg>
