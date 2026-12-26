@@ -2,7 +2,7 @@
 
 <img src="./assets/terminal-header.svg" alt="Soham Kharatmal — terminal profile banner" width="100%" />
 
-<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2800&pause=900&color=00FF9C&center=true&vCenter=true&width=720&lines=SY+Computer+Engineering+%40+VJTI+Mumbai;Competitive+Programming+Enthusiast;Exploring+AI%2C+ML+%26+Deep+Learning;Currently+Exploring+Transformers;Build.+Learn.+Solve.+Repeat." alt="Typing SVG" /></a>
+<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2800&pause=900&color=00FF9C&center=true&vCenter=true&width=720&lines=SY+Computer+Engineering+%40+VJTI+Mumbai;Competitive+Programming+Enthusiast;Interested+in+Open+Source;Exploring+AI%2C+ML+%26+Deep+Learning;Currently+Exploring+Transformers;Build.+Learn.+Solve.+Repeat." alt="Typing SVG" /></a>
 
 <a href="https://www.linkedin.com/in/sohamkharatmal/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://leetcode.com/u/SohamKharatmal/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
@@ -19,13 +19,14 @@
 <table>
 <tr><td><b>NAME</b></td><td>Soham Kharatmal</td></tr>
 <tr><td><b>EDUCATION</b></td><td>SY Computer Engineering · VJTI, Mumbai</td></tr>
-<tr><td><b>FOCUS</b></td><td>Competitive Programming · AI &amp; Machine Learning</td></tr>
+<tr><td><b>FOCUS</b></td><td>Competitive Programming · AI &amp; Machine Learning · Open Source</td></tr>
 <tr><td><b>EXPLORING</b></td><td>Deep Learning · Transformers · Emerging Technologies</td></tr>
 </table>
 
 I'm a **Second-Year (SY) Computer Engineering student at VJTI, Mumbai**, interested in building a strong foundation in computer science and exploring intelligent systems.
 
 - 🧩 **Competitive Programming:** I enjoy problem-solving, algorithms, and sharpening my programming fundamentals.
+- 🌍 **Open Source:** Interested in exploring open-source projects, learning from the community, and contributing to collaborative software.
 - 🤖 **AI & Machine Learning:** Interested in machine learning, deep learning, and practical AI applications.
 - 🧠 **Currently exploring:** Transformer architectures and how attention-based models work.
 - 🔬 **Learning by building:** Experimenting with projects that connect theory with implementation.
