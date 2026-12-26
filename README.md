@@ -128,7 +128,7 @@ A deep-learning project exploring transfer learning with a pretrained Vision Tra
 
 ```cpp
 #include <iostream>
-
+using namespace std;
 int main() {
     while (curious) {
         learn();
