@@ -1,0 +1,138 @@
+<div align="center">
+
+<img src="./assets/terminal-header.svg" alt="Soham Kharatmal — terminal profile banner" width="100%" />
+
+<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2800&pause=900&color=00FF9C&center=true&vCenter=true&width=720&lines=SY+Computer+Engineering+%40+VJTI+Mumbai;Competitive+Programming+Enthusiast;Exploring+AI%2C+ML+%26+Deep+Learning;Currently+Exploring+Transformers;Build.+Learn.+Solve.+Repeat." alt="Typing SVG" /></a>
+
+<a href="https://www.linkedin.com/in/sohamkharatmal/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://leetcode.com/u/SohamKharatmal/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+<a href="https://github.com/sohamkharatmal"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+
+<img src="https://komarev.com/ghpvc/?username=sohamkharatmal&style=flat-square&color=00ff9c&label=PROFILE+VIEWS" alt="Profile views"/>
+
+</div>
+
+---
+
+## \`$ whoami\`
+
+\`\`\`bash
+> whoami
+Soham Kharatmal
+
+> education
+SY Computer Engineering student
+Veermata Jijabai Technological Institute (VJTI), Mumbai
+
+> interests
+Competitive Programming
+Artificial Intelligence & Machine Learning
+Deep Learning | Transformers | Emerging Technologies
+\`\`\`
+
+I'm a **Second-Year (SY) Computer Engineering student at VJTI, Mumbai**, interested in building a strong foundation in computer science and exploring intelligent systems.
+
+- 🧩 **Competitive Programming:** I enjoy problem-solving, algorithms, and sharpening my programming fundamentals.
+- 🤖 **AI & Machine Learning:** Interested in machine learning, deep learning, and practical AI applications.
+- 🧠 **Currently exploring:** Transformer architectures and how attention-based models work.
+- 🔬 **Learning by building:** Experimenting with projects that connect theory with implementation.
+- ⚡ **Curious about:** Emerging technologies and ideas worth exploring.
+
+---
+
+## \`$ ls ./projects\`
+
+### 🧠 [Brain Tumour Classification using Vision Transformer (ViT)](https://github.com/sohamkharatmal/BRAIN-TUMOUR-CLASSIFICATION-USING-VIT)
+
+A deep-learning project exploring transfer learning with a pretrained Vision Transformer to classify brain MRI images into four dataset categories: Glioma, Meningioma, No Tumour, and Pituitary.
+
+**Tech:** Python · PyTorch · Hugging Face Transformers · Vision Transformer · NumPy · Pandas · Matplotlib · Scikit-learn
+
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-00FF9C?style=for-the-badge&logo=github&logoColor=black)](https://github.com/sohamkharatmal/BRAIN-TUMOUR-CLASSIFICATION-USING-VIT)
+[![Hugging Face Model](https://img.shields.io/badge/MODEL-Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/Sohaaam/Brain_Tumour_ViT)
+
+<sub>Educational/research project only — not a clinically validated diagnostic system.</sub>
+
+---
+
+## \`$ tech --stack\`
+
+**Languages & Web**
+
+<p>
+<img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white"/>
+<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+</p>
+
+**AI / ML & Data Science**
+
+<p>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Machine_Learning-00A67D?style=flat-square"/>
+<img src="https://img.shields.io/badge/Deep_Learning-7356BF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Transformers-Exploring-00A67D?style=flat-square"/>
+</p>
+
+**Tools & Platforms**
+
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white"/>
+<img src="https://img.shields.io/badge/Antigravity-333333?style=flat-square"/>
+</p>
+
+---
+
+## \`$ stats --github\`
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=sohamkharatmal&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=sohamkharatmal&theme=dark&hide_border=true&background=0D1117&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C" alt="GitHub contribution streak"/>
+
+<img width="90%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sohamkharatmal&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF9C&text_color=C9D1D9" alt="Most used languages"/>
+
+</div>
+
+## \`$ stats --leetcode\`
+
+<div align="center">
+
+<a href="https://leetcode.com/u/SohamKharatmal/">
+<img src="https://leetcard.jacoblin.cool/SohamKharatmal?theme=dark&font=Fira%20Code&ext=heatmap" width="90%" alt="LeetCode profile statistics"/>
+</a>
+
+</div>
+
+---
+
+## \`$ connect\`
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/sohamkharatmal/"><img src="https://img.shields.io/badge/LinkedIn-Soham_Kharatmal-0A66C2?style=for-the-badge&logo=linkedin"/></a>
+<a href="https://leetcode.com/u/SohamKharatmal/"><img src="https://img.shields.io/badge/LeetCode-SohamKharatmal-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+<a href="https://github.com/sohamkharatmal"><img src="https://img.shields.io/badge/GitHub-sohamkharatmal-181717?style=for-the-badge&logo=github"/></a>
+
+\`\`\`text
+while (curious) {
+    learn();
+    solve();
+    experiment();
+    build();
+}
+\`\`\`
+
+**Thanks for visiting! Let's connect, collaborate, and build something meaningful.**
+
+</div>
