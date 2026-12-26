@@ -52,7 +52,7 @@ A deep-learning project exploring transfer learning with a pretrained Vision Tra
 
 **Languages & Web**
 
-<p>
+<p align="center">
 <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white"/>
 <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
 <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white"/>
@@ -64,7 +64,7 @@ A deep-learning project exploring transfer learning with a pretrained Vision Tra
 
 **AI / ML & Data Science**
 
-<p>
+<p align="center">
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
 <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
@@ -77,23 +77,30 @@ A deep-learning project exploring transfer learning with a pretrained Vision Tra
 
 **Tools & Platforms**
 
-<p>
+<p align="center">
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Unity-222222?style=flat-square&logo=unity&logoColor=white"/>
 <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white"/>
 <img src="https://img.shields.io/badge/Antigravity-333333?style=flat-square"/>
 </p>
 
 ---
 
-## `$ stats --github`
+## \`$ stats --github\`
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=sohamkharatmal&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=sohamkharatmal&theme=dark&hide_border=true&background=0D1117&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C" alt="GitHub contribution streak"/>
+<a href="https://github.com/sohamkharatmal">
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sohamkharatmal&theme=github_dark" alt="GitHub profile summary"/>
+</a>
 
-<img width="90%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sohamkharatmal&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF9C&text_color=C9D1D9" alt="Most used languages"/>
+<a href="https://github.com/sohamkharatmal">
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sohamkharatmal&theme=github_dark" alt="GitHub statistics"/>
+</a>
+<a href="https://github.com/sohamkharatmal">
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sohamkharatmal&theme=github_dark" alt="Most used languages"/>
+</a>
 
 </div>
 
@@ -117,14 +124,17 @@ A deep-learning project exploring transfer learning with a pretrained Vision Tra
 <a href="https://leetcode.com/u/SohamKharatmal/"><img src="https://img.shields.io/badge/LeetCode-SohamKharatmal-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
 <a href="https://github.com/sohamkharatmal"><img src="https://img.shields.io/badge/GitHub-sohamkharatmal-181717?style=for-the-badge&logo=github"/></a>
 
-```text
-while (curious) {
-    learn();
-    solve();
-    experiment();
-    build();
-}
-```
+<table align="center">
+<tr><td align="center">
+
+**while (curious)**
+
+learn() &nbsp; · &nbsp; solve() &nbsp; · &nbsp; experiment() &nbsp; · &nbsp; build()
+
+<sub>Keep learning. Keep solving. Keep building.</sub>
+
+</td></tr>
+</table>
 
 **Thanks for visiting! Let's connect, collaborate, and build something meaningful.**
 
