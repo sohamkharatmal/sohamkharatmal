@@ -14,21 +14,14 @@
 
 ---
 
-## \`$ whoami\`
+## `$ whoami`
 
-\`\`\`bash
-> whoami
-Soham Kharatmal
-
-> education
-SY Computer Engineering student
-Veermata Jijabai Technological Institute (VJTI), Mumbai
-
-> interests
-Competitive Programming
-Artificial Intelligence & Machine Learning
-Deep Learning | Transformers | Emerging Technologies
-\`\`\`
+<table>
+<tr><td><b>NAME</b></td><td>Soham Kharatmal</td></tr>
+<tr><td><b>EDUCATION</b></td><td>SY Computer Engineering · VJTI, Mumbai</td></tr>
+<tr><td><b>FOCUS</b></td><td>Competitive Programming · AI &amp; Machine Learning</td></tr>
+<tr><td><b>EXPLORING</b></td><td>Deep Learning · Transformers · Emerging Technologies</td></tr>
+</table>
 
 I'm a **Second-Year (SY) Computer Engineering student at VJTI, Mumbai**, interested in building a strong foundation in computer science and exploring intelligent systems.
 
@@ -40,7 +33,7 @@ I'm a **Second-Year (SY) Computer Engineering student at VJTI, Mumbai**, interes
 
 ---
 
-## \`$ ls ./projects\`
+## `$ ls ./projects`
 
 ### 🧠 [Brain Tumour Classification using Vision Transformer (ViT)](https://github.com/sohamkharatmal/BRAIN-TUMOUR-CLASSIFICATION-USING-VIT)
 
@@ -55,7 +48,7 @@ A deep-learning project exploring transfer learning with a pretrained Vision Tra
 
 ---
 
-## \`$ tech --stack\`
+## `$ tech --stack`
 
 **Languages & Web**
 
@@ -93,7 +86,7 @@ A deep-learning project exploring transfer learning with a pretrained Vision Tra
 
 ---
 
-## \`$ stats --github\`
+## `$ stats --github`
 
 <div align="center">
 
@@ -104,7 +97,7 @@ A deep-learning project exploring transfer learning with a pretrained Vision Tra
 
 </div>
 
-## \`$ stats --leetcode\`
+## `$ stats --leetcode`
 
 <div align="center">
 
@@ -116,7 +109,7 @@ A deep-learning project exploring transfer learning with a pretrained Vision Tra
 
 ---
 
-## \`$ connect\`
+## `$ connect`
 
 <div align="center">
 
@@ -124,14 +117,14 @@ A deep-learning project exploring transfer learning with a pretrained Vision Tra
 <a href="https://leetcode.com/u/SohamKharatmal/"><img src="https://img.shields.io/badge/LeetCode-SohamKharatmal-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
 <a href="https://github.com/sohamkharatmal"><img src="https://img.shields.io/badge/GitHub-sohamkharatmal-181717?style=for-the-badge&logo=github"/></a>
 
-\`\`\`text
+```text
 while (curious) {
     learn();
     solve();
     experiment();
     build();
 }
-\`\`\`
+```
 
 **Thanks for visiting! Let's connect, collaborate, and build something meaningful.**
 
