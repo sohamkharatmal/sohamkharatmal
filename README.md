@@ -125,6 +125,7 @@ A deep-learning project exploring transfer learning with a pretrained Vision Tra
 <a href="https://github.com/sohamkharatmal"><img src="https://img.shields.io/badge/GitHub-sohamkharatmal-181717?style=for-the-badge&logo=github"/></a>
 
 **`~/soham/life.cpp` — EXECUTION IN PROGRESS**
+</div>
 
 ```cpp
 #include <iostream>
@@ -140,9 +141,9 @@ int main() {
     return 0;
 }
 ```
-
+<div align="center">
 <sub>STATUS: Always learning · Always building</sub>
 
 **Thanks for visiting! Let's connect, collaborate, and build something meaningful.**
-
 </div>
+
